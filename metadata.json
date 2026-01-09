@@ -1,0 +1,9 @@
+{
+  "name": "EcoHeart Global - Sustainable NGO Platform",
+  "description": "A comprehensive NGO website for EcoHeart Global, featuring impact tracking, project showcases, automated donation flows, and an AI-powered mission assistant with voice and video generation capabilities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
